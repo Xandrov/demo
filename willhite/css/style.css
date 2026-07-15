@@ -196,12 +196,13 @@ section{ padding: 96px 0; }
 .card{
   background:#fff; border:1px solid var(--line); border-radius: var(--radius);
   padding: 30px; transition: transform .18s ease, box-shadow .18s ease; box-shadow: var(--shadow-sm);
+  display:flex; flex-direction:column;
 }
 .card:hover{ transform: translateY(-4px); box-shadow: var(--shadow-md); }
 .card .icon-tile{ width:52px; height:52px; border-radius:14px; background: var(--cream-dark); display:flex; align-items:center; justify-content:center; color: var(--teal); margin-bottom:18px; }
 .card .icon-tile svg{ width:26px; height:26px; }
 .card h3{ font-size:1.15rem; margin-bottom:.4em; }
-.card a.card-link{ font-weight:700; color: var(--copper); font-size:.9rem; display:inline-flex; align-items:center; gap:6px; margin-top:10px; }
+.card a.card-link{ font-weight:700; color: var(--copper); font-size:.9rem; display:inline-flex; align-items:center; gap:6px; margin-top:auto; padding-top:10px; }
 
 .card-compact{ background:#fff; border:1px solid var(--line); border-radius: var(--radius-sm); padding:18px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; transition: box-shadow .15s ease, transform .15s ease; }
 .card-compact:hover{ box-shadow: var(--shadow-sm); transform: translateY(-2px); }
